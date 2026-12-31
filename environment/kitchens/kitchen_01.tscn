@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwosmcbh3jx1b"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_12a8m"]
+size = Vector3(12, 0.2, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wmi2v"]
+size = Vector3(12, 0.2, 10)
+
+[node name="Kitchen" type="Node3D" unique_id=672624870]
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1077407275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=161595473]
+mesh = SubResource("BoxMesh_12a8m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=425049628]
+shape = SubResource("BoxShape3D_wmi2v")
+debug_color = Color(7.70092e-07, 0.61142504, 0.6309396, 0.41960785)

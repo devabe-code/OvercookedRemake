@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://cfwit30b4ygwb"]
 
+[ext_resource type="PackedScene" uid="uid://cwosmcbh3jx1b" path="res://environment/kitchens/kitchen_01.tscn" id="1_ig7tw"]
+
 [node name="Main" type="Node" unique_id=2062895044]
 
 [node name="World" type="Node3D" parent="." unique_id=952151014]
+
+[node name="Kitchen" parent="World" unique_id=672624870 instance=ExtResource("1_ig7tw")]
